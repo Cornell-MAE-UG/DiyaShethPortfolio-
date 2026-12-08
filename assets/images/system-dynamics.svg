@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">System dynamics dissection</title>
+  <desc id="desc">A spring and mass diagram above a damped oscillation curve.</desc>
+  <rect width="960" height="640" fill="#eef3f7"/>
+  <g fill="none" stroke="#254b63" stroke-width="7" stroke-linejoin="round">
+    <path d="M150 150v200m0-100h65l20-35 30 70 30-70 30 70 30-70 20 35h65"/>
+    <rect x="440" y="185" width="140" height="130" rx="12" fill="#d5e6ef"/>
+    <path d="M580 250h165m-25-20 25 20-25 20"/>
+    <path d="M150 400v130h620" stroke="#a1b4c0" stroke-width="4"/>
+    <path d="M165 465c30-150 60-150 90 0s60 110 90 0 60-80 90 0 60 55 90 0 60-35 90 0 60 20 90 0 40-8 60 0" stroke="#347c96" stroke-width="6"/>
+  </g>
+  <text x="480" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#254b63">SYSTEM DYNAMICS</text>
+  <text x="510" y="263" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#254b63">m</text>
+  <text x="480" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#526c7c">MAE 3260 · Dissection</text>
+</svg>
